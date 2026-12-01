@@ -1,0 +1,57 @@
+# Maven build output
+/target/
+
+# Compiled Java files
+*.class
+*.jar
+*.war
+*.ear
+
+# Local academic records
+/data/
+
+# Generated academic reports
+/reports/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Tooling / modernization hooks (not part of the application)
+.github/
+
+# Visual Studio Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+.factorypath
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# JVM crash reports
+hs_err_pid*
+replay_pid*
